@@ -4,6 +4,8 @@
 
 **Offene Referenzdaten zu Nahrungsergänzungsmitteln in Deutschland – mit Quelle zu jeder Zahl: DGE-Referenzwerte, EU-Nährstoffbezugswerte (NRV), BfR-Höchstmengen, EFSA-Obergrenzen, Kombinationen und Abstände zu Medikamenten.**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25107838.svg)](https://doi.org/10.5281/zenodo.25107838)
+
 Dataset by **[NervaraLab](https://nervaralab.com)** – compiled and maintained by NervaraLab (author: [Yuri Koch](https://nervaralab.com/pages/ueber-den-autor)) · License: [CC BY 4.0](LICENSE) · Version 1.0.0 (2026-12-11)
 
 ---
@@ -71,7 +73,7 @@ Every row in the data files carries its own `sources` list.
 
 ## How to cite / Zitieren
 
-> NervaraLab (2026): *German Supplement Reference Data*, Version 1.0.0. https://github.com/NervaraLab/german-supplement-reference-data – CC BY 4.0. https://nervaralab.com
+> NervaraLab (2026): *German Supplement Reference Data* (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25107838 – CC BY 4.0. https://nervaralab.com
 
 Machine-readable citation: [`CITATION.cff`](CITATION.cff).
 
