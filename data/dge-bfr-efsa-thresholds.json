@@ -1,0 +1,602 @@
+{
+  "meta": {
+    "dataset": "German supplement reference values: DGE, NRV, BfR, EFSA",
+    "version": "1.0.0",
+    "sources_checked": "2026-10-12",
+    "published": "2026-12-11",
+    "publisher": "NervaraLab",
+    "publisher_url": "https://nervaralab.com",
+    "license": "CC-BY-4.0",
+    "live_table": "https://nervaralab.com/pages/dosierung-tagesbedarf",
+    "notes": [
+      "DGE = Deutsche Gesellschaft für Ernährung (reference intake from all sources, adults).",
+      "NRV = nutrient reference value printed on EU labels (Regulation (EU) No 1169/2011) – a labelling value, not a requirement.",
+      "BfR = proposed maximum amount per daily portion of a food supplement in Germany. These are proposals, not legally binding limits.",
+      "EFSA UL = tolerable upper intake level from all sources combined.",
+      "null = no value established or not applicable.",
+      "Not medical advice."
+    ],
+    "attribution": "NervaraLab (https://nervaralab.com) – German Supplement Reference Data, CC BY 4.0",
+    "attribution_required": "CC BY 4.0: when reusing, name \"NervaraLab\" and link https://nervaralab.com or this repository."
+  },
+  "data": [
+    {
+      "nutrient_de": "Magnesium",
+      "nutrient_en": "Magnesium",
+      "unit": "mg",
+      "dge_reference_women": 300,
+      "dge_reference_men": 350,
+      "dge_note": null,
+      "nrv_eu": 375,
+      "bfr_max_per_daily_portion_supplement": 250,
+      "bfr_note": "per daily portion; split into at least two portions",
+      "efsa_tolerable_upper_intake_level": 250,
+      "efsa_note": "UL applies to supplements/fortified foods only",
+      "sources": [
+        {
+          "title": "DGE/ÖGE reference values (2024), minerals – via gesundheit.gv.at",
+          "url": "https://www.gesundheit.gv.at/leben/ernaehrung/info/mineralstoffe-tagesbedarf.html"
+        },
+        {
+          "title": "Regulation (EU) No 1169/2011, Annex XIII (NRV)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/deu"
+        },
+        {
+          "title": "BfR opinion 009/2021, maximum levels for vitamins and minerals in food supplements",
+          "url": "https://www.bfr.bund.de/cm/343/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln.pdf"
+        },
+        {
+          "title": "EFSA Overview on Tolerable Upper Intake Levels (2024)",
+          "url": "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+        }
+      ],
+      "nervaralab_tool": "https://nervaralab.com/pages/magnesium-rechner",
+      "nervaralab_reference_page": "https://nervaralab.com/pages/dosierung-tagesbedarf"
+    },
+    {
+      "nutrient_de": "Zink",
+      "nutrient_en": "Zinc",
+      "unit": "mg",
+      "dge_reference_women": 8,
+      "dge_reference_men": 14,
+      "dge_note": "medium phytate intake",
+      "nrv_eu": 10,
+      "bfr_max_per_daily_portion_supplement": 6.5,
+      "bfr_note": null,
+      "efsa_tolerable_upper_intake_level": 25,
+      "efsa_note": null,
+      "sources": [
+        {
+          "title": "DGE/ÖGE reference values (2024), minerals – via gesundheit.gv.at",
+          "url": "https://www.gesundheit.gv.at/leben/ernaehrung/info/mineralstoffe-tagesbedarf.html"
+        },
+        {
+          "title": "Regulation (EU) No 1169/2011, Annex XIII (NRV)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/deu"
+        },
+        {
+          "title": "BfR opinion 009/2021, maximum levels for vitamins and minerals in food supplements",
+          "url": "https://www.bfr.bund.de/cm/343/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln.pdf"
+        },
+        {
+          "title": "EFSA Overview on Tolerable Upper Intake Levels (2024)",
+          "url": "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+        }
+      ],
+      "nervaralab_tool": "https://nervaralab.com/pages/zink-rechner",
+      "nervaralab_reference_page": "https://nervaralab.com/pages/dosierung-tagesbedarf"
+    },
+    {
+      "nutrient_de": "Vitamin D",
+      "nutrient_en": "Vitamin D",
+      "unit": "µg",
+      "dge_reference_women": 20,
+      "dge_reference_men": 20,
+      "dge_note": "without endogenous synthesis (800 IU)",
+      "nrv_eu": 5,
+      "bfr_max_per_daily_portion_supplement": 20,
+      "bfr_note": null,
+      "efsa_tolerable_upper_intake_level": 100,
+      "efsa_note": null,
+      "sources": [
+        {
+          "title": "DGE/ÖGE reference values (2024), vitamins – via gesundheit.gv.at",
+          "url": "https://www.gesundheit.gv.at/leben/ernaehrung/info/tagesbedarf-vitamine.html"
+        },
+        {
+          "title": "Regulation (EU) No 1169/2011, Annex XIII (NRV)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/deu"
+        },
+        {
+          "title": "BfR update 2023, vitamin D",
+          "url": "https://www.bfr.bund.de/cm/343/aktualisierung-2023-hoechstmengenvorschlaege-fuer-vitamin-d-in-lebensmitteln-inklusive-nahrungsergaenzungsmitteln.pdf"
+        },
+        {
+          "title": "EFSA Overview on Tolerable Upper Intake Levels (2024)",
+          "url": "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+        }
+      ],
+      "nervaralab_tool": "https://nervaralab.com/pages/vitamin-d-rechner-ie-in-mikrogramm",
+      "nervaralab_reference_page": "https://nervaralab.com/pages/dosierung-tagesbedarf"
+    },
+    {
+      "nutrient_de": "Vitamin K",
+      "nutrient_en": "Vitamin K",
+      "unit": "µg",
+      "dge_reference_women": 60,
+      "dge_reference_men": 70,
+      "dge_note": null,
+      "nrv_eu": 75,
+      "bfr_max_per_daily_portion_supplement": null,
+      "bfr_note": "K2 (menaquinone): 25 µg; K1 (phylloquinone): 80 µg",
+      "efsa_tolerable_upper_intake_level": null,
+      "efsa_note": "not established",
+      "sources": [
+        {
+          "title": "DGE/ÖGE reference values (2024), vitamins – via gesundheit.gv.at",
+          "url": "https://www.gesundheit.gv.at/leben/ernaehrung/info/tagesbedarf-vitamine.html"
+        },
+        {
+          "title": "Regulation (EU) No 1169/2011, Annex XIII (NRV)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/deu"
+        },
+        {
+          "title": "BfR opinion 009/2021, maximum levels for vitamins and minerals in food supplements",
+          "url": "https://www.bfr.bund.de/cm/343/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln.pdf"
+        },
+        {
+          "title": "EFSA Overview on Tolerable Upper Intake Levels (2024)",
+          "url": "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+        }
+      ],
+      "nervaralab_tool": "https://nervaralab.com/pages/nrv-rechner-naehrstoffe",
+      "nervaralab_reference_page": "https://nervaralab.com/pages/dosierung-tagesbedarf"
+    },
+    {
+      "nutrient_de": "Vitamin A",
+      "nutrient_en": "Vitamin A",
+      "unit": "µg",
+      "dge_reference_women": 700,
+      "dge_reference_men": 850,
+      "dge_note": "retinol activity equivalent",
+      "nrv_eu": 800,
+      "bfr_max_per_daily_portion_supplement": 200,
+      "bfr_note": null,
+      "efsa_tolerable_upper_intake_level": 3000,
+      "efsa_note": null,
+      "sources": [
+        {
+          "title": "DGE/ÖGE reference values (2024), vitamins – via gesundheit.gv.at",
+          "url": "https://www.gesundheit.gv.at/leben/ernaehrung/info/tagesbedarf-vitamine.html"
+        },
+        {
+          "title": "Regulation (EU) No 1169/2011, Annex XIII (NRV)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/deu"
+        },
+        {
+          "title": "BfR opinion 009/2021, maximum levels for vitamins and minerals in food supplements",
+          "url": "https://www.bfr.bund.de/cm/343/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln.pdf"
+        },
+        {
+          "title": "EFSA Overview on Tolerable Upper Intake Levels (2024)",
+          "url": "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+        }
+      ],
+      "nervaralab_tool": "https://nervaralab.com/pages/nrv-rechner-naehrstoffe",
+      "nervaralab_reference_page": "https://nervaralab.com/pages/dosierung-tagesbedarf"
+    },
+    {
+      "nutrient_de": "Vitamin E",
+      "nutrient_en": "Vitamin E",
+      "unit": "mg",
+      "dge_reference_women": 12,
+      "dge_reference_men": 14,
+      "dge_note": null,
+      "nrv_eu": 12,
+      "bfr_max_per_daily_portion_supplement": 30,
+      "bfr_note": null,
+      "efsa_tolerable_upper_intake_level": 300,
+      "efsa_note": null,
+      "sources": [
+        {
+          "title": "DGE/ÖGE reference values (2024), vitamins – via gesundheit.gv.at",
+          "url": "https://www.gesundheit.gv.at/leben/ernaehrung/info/tagesbedarf-vitamine.html"
+        },
+        {
+          "title": "Regulation (EU) No 1169/2011, Annex XIII (NRV)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/deu"
+        },
+        {
+          "title": "BfR opinion 009/2021, maximum levels for vitamins and minerals in food supplements",
+          "url": "https://www.bfr.bund.de/cm/343/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln.pdf"
+        },
+        {
+          "title": "EFSA Overview on Tolerable Upper Intake Levels (2024)",
+          "url": "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+        }
+      ],
+      "nervaralab_tool": "https://nervaralab.com/pages/nrv-rechner-naehrstoffe",
+      "nervaralab_reference_page": "https://nervaralab.com/pages/dosierung-tagesbedarf"
+    },
+    {
+      "nutrient_de": "Vitamin C",
+      "nutrient_en": "Vitamin C",
+      "unit": "mg",
+      "dge_reference_women": 95,
+      "dge_reference_men": 110,
+      "dge_note": null,
+      "nrv_eu": 80,
+      "bfr_max_per_daily_portion_supplement": 250,
+      "bfr_note": null,
+      "efsa_tolerable_upper_intake_level": null,
+      "efsa_note": "not established",
+      "sources": [
+        {
+          "title": "DGE/ÖGE reference values (2024), vitamins – via gesundheit.gv.at",
+          "url": "https://www.gesundheit.gv.at/leben/ernaehrung/info/tagesbedarf-vitamine.html"
+        },
+        {
+          "title": "Regulation (EU) No 1169/2011, Annex XIII (NRV)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/deu"
+        },
+        {
+          "title": "BfR opinion 009/2021, maximum levels for vitamins and minerals in food supplements",
+          "url": "https://www.bfr.bund.de/cm/343/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln.pdf"
+        },
+        {
+          "title": "EFSA Overview on Tolerable Upper Intake Levels (2024)",
+          "url": "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+        }
+      ],
+      "nervaralab_tool": "https://nervaralab.com/pages/nrv-rechner-naehrstoffe",
+      "nervaralab_reference_page": "https://nervaralab.com/pages/dosierung-tagesbedarf"
+    },
+    {
+      "nutrient_de": "Vitamin B1 (Thiamin)",
+      "nutrient_en": "Vitamin B1 (thiamine)",
+      "unit": "mg",
+      "dge_reference_women": 1,
+      "dge_reference_men": 1.2,
+      "dge_note": null,
+      "nrv_eu": 1.1,
+      "bfr_max_per_daily_portion_supplement": null,
+      "bfr_note": "no maximum level needed",
+      "efsa_tolerable_upper_intake_level": null,
+      "efsa_note": "not established",
+      "sources": [
+        {
+          "title": "DGE/ÖGE reference values (2024), vitamins – via gesundheit.gv.at",
+          "url": "https://www.gesundheit.gv.at/leben/ernaehrung/info/tagesbedarf-vitamine.html"
+        },
+        {
+          "title": "Regulation (EU) No 1169/2011, Annex XIII (NRV)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/deu"
+        },
+        {
+          "title": "BfR opinion 009/2021, maximum levels for vitamins and minerals in food supplements",
+          "url": "https://www.bfr.bund.de/cm/343/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln.pdf"
+        },
+        {
+          "title": "EFSA Overview on Tolerable Upper Intake Levels (2024)",
+          "url": "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+        }
+      ],
+      "nervaralab_tool": "https://nervaralab.com/pages/nrv-rechner-naehrstoffe",
+      "nervaralab_reference_page": "https://nervaralab.com/pages/dosierung-tagesbedarf"
+    },
+    {
+      "nutrient_de": "Vitamin B2 (Riboflavin)",
+      "nutrient_en": "Vitamin B2 (riboflavin)",
+      "unit": "mg",
+      "dge_reference_women": 1.1,
+      "dge_reference_men": 1.4,
+      "dge_note": null,
+      "nrv_eu": 1.4,
+      "bfr_max_per_daily_portion_supplement": null,
+      "bfr_note": "no maximum level needed",
+      "efsa_tolerable_upper_intake_level": null,
+      "efsa_note": "not established",
+      "sources": [
+        {
+          "title": "DGE/ÖGE reference values (2024), vitamins – via gesundheit.gv.at",
+          "url": "https://www.gesundheit.gv.at/leben/ernaehrung/info/tagesbedarf-vitamine.html"
+        },
+        {
+          "title": "Regulation (EU) No 1169/2011, Annex XIII (NRV)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/deu"
+        },
+        {
+          "title": "BfR opinion 009/2021, maximum levels for vitamins and minerals in food supplements",
+          "url": "https://www.bfr.bund.de/cm/343/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln.pdf"
+        },
+        {
+          "title": "EFSA Overview on Tolerable Upper Intake Levels (2024)",
+          "url": "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+        }
+      ],
+      "nervaralab_tool": "https://nervaralab.com/pages/nrv-rechner-naehrstoffe",
+      "nervaralab_reference_page": "https://nervaralab.com/pages/dosierung-tagesbedarf"
+    },
+    {
+      "nutrient_de": "Niacin",
+      "nutrient_en": "Niacin",
+      "unit": "mg",
+      "dge_reference_women": 12,
+      "dge_reference_men": 15,
+      "dge_note": null,
+      "nrv_eu": 16,
+      "bfr_max_per_daily_portion_supplement": 160,
+      "bfr_note": "as nicotinamide",
+      "efsa_tolerable_upper_intake_level": 900,
+      "efsa_note": "as nicotinamide",
+      "sources": [
+        {
+          "title": "DGE/ÖGE reference values (2024), vitamins – via gesundheit.gv.at",
+          "url": "https://www.gesundheit.gv.at/leben/ernaehrung/info/tagesbedarf-vitamine.html"
+        },
+        {
+          "title": "Regulation (EU) No 1169/2011, Annex XIII (NRV)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/deu"
+        },
+        {
+          "title": "BfR opinion 009/2021, maximum levels for vitamins and minerals in food supplements",
+          "url": "https://www.bfr.bund.de/cm/343/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln.pdf"
+        },
+        {
+          "title": "EFSA Overview on Tolerable Upper Intake Levels (2024)",
+          "url": "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+        }
+      ],
+      "nervaralab_tool": "https://nervaralab.com/pages/nrv-rechner-naehrstoffe",
+      "nervaralab_reference_page": "https://nervaralab.com/pages/dosierung-tagesbedarf"
+    },
+    {
+      "nutrient_de": "Vitamin B6",
+      "nutrient_en": "Vitamin B6",
+      "unit": "mg",
+      "dge_reference_women": 1.4,
+      "dge_reference_men": 1.6,
+      "dge_note": null,
+      "nrv_eu": 1.4,
+      "bfr_max_per_daily_portion_supplement": 0.9,
+      "bfr_note": "BfR update 2024",
+      "efsa_tolerable_upper_intake_level": 12,
+      "efsa_note": null,
+      "sources": [
+        {
+          "title": "DGE/ÖGE reference values (2024), vitamins – via gesundheit.gv.at",
+          "url": "https://www.gesundheit.gv.at/leben/ernaehrung/info/tagesbedarf-vitamine.html"
+        },
+        {
+          "title": "Regulation (EU) No 1169/2011, Annex XIII (NRV)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/deu"
+        },
+        {
+          "title": "BfR update 2024, vitamin B6",
+          "url": "https://www.bfr.bund.de/cm/343/aktualisierung-2024-hoechstmengenvorschlaege-fuer-vitamin-b6-in-lebensmitteln-inklusive-nahrungsergaenzungsmitteln.pdf"
+        },
+        {
+          "title": "EFSA Overview on Tolerable Upper Intake Levels (2024)",
+          "url": "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+        }
+      ],
+      "nervaralab_tool": "https://nervaralab.com/pages/nrv-rechner-naehrstoffe",
+      "nervaralab_reference_page": "https://nervaralab.com/pages/dosierung-tagesbedarf"
+    },
+    {
+      "nutrient_de": "Folsäure",
+      "nutrient_en": "Folic acid",
+      "unit": "µg",
+      "dge_reference_women": 300,
+      "dge_reference_men": 300,
+      "dge_note": "as folate",
+      "nrv_eu": 200,
+      "bfr_max_per_daily_portion_supplement": 200,
+      "bfr_note": "400 µg when planning pregnancy",
+      "efsa_tolerable_upper_intake_level": 1000,
+      "efsa_note": "added folic acid",
+      "sources": [
+        {
+          "title": "DGE/ÖGE reference values (2024), vitamins – via gesundheit.gv.at",
+          "url": "https://www.gesundheit.gv.at/leben/ernaehrung/info/tagesbedarf-vitamine.html"
+        },
+        {
+          "title": "Regulation (EU) No 1169/2011, Annex XIII (NRV)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/deu"
+        },
+        {
+          "title": "BfR update 2024, folic acid",
+          "url": "https://www.bfr.bund.de/cm/343/aktualisierung-2024-hoechstmengenvorschlaege-fuer-folsaeure-in-lebensmitteln-inklusive-nahrungsergaenzungsmitteln.pdf"
+        },
+        {
+          "title": "EFSA Overview on Tolerable Upper Intake Levels (2024)",
+          "url": "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+        }
+      ],
+      "nervaralab_tool": "https://nervaralab.com/pages/nrv-rechner-naehrstoffe",
+      "nervaralab_reference_page": "https://nervaralab.com/pages/dosierung-tagesbedarf"
+    },
+    {
+      "nutrient_de": "Vitamin B12",
+      "nutrient_en": "Vitamin B12",
+      "unit": "µg",
+      "dge_reference_women": 4,
+      "dge_reference_men": 4,
+      "dge_note": null,
+      "nrv_eu": 2.5,
+      "bfr_max_per_daily_portion_supplement": 25,
+      "bfr_note": null,
+      "efsa_tolerable_upper_intake_level": null,
+      "efsa_note": "not established",
+      "sources": [
+        {
+          "title": "DGE/ÖGE reference values (2024), vitamins – via gesundheit.gv.at",
+          "url": "https://www.gesundheit.gv.at/leben/ernaehrung/info/tagesbedarf-vitamine.html"
+        },
+        {
+          "title": "Regulation (EU) No 1169/2011, Annex XIII (NRV)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/deu"
+        },
+        {
+          "title": "BfR opinion 009/2021, maximum levels for vitamins and minerals in food supplements",
+          "url": "https://www.bfr.bund.de/cm/343/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln.pdf"
+        },
+        {
+          "title": "EFSA Overview on Tolerable Upper Intake Levels (2024)",
+          "url": "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+        }
+      ],
+      "nervaralab_tool": "https://nervaralab.com/pages/nrv-rechner-naehrstoffe",
+      "nervaralab_reference_page": "https://nervaralab.com/pages/dosierung-tagesbedarf"
+    },
+    {
+      "nutrient_de": "Biotin",
+      "nutrient_en": "Biotin",
+      "unit": "µg",
+      "dge_reference_women": 40,
+      "dge_reference_men": 40,
+      "dge_note": null,
+      "nrv_eu": 50,
+      "bfr_max_per_daily_portion_supplement": null,
+      "bfr_note": "no maximum level needed; from approx. 150 µg/day lab tests can be affected",
+      "efsa_tolerable_upper_intake_level": null,
+      "efsa_note": "not established",
+      "sources": [
+        {
+          "title": "DGE/ÖGE reference values (2024), vitamins – via gesundheit.gv.at",
+          "url": "https://www.gesundheit.gv.at/leben/ernaehrung/info/tagesbedarf-vitamine.html"
+        },
+        {
+          "title": "Regulation (EU) No 1169/2011, Annex XIII (NRV)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/deu"
+        },
+        {
+          "title": "BfR opinion 009/2021, maximum levels for vitamins and minerals in food supplements",
+          "url": "https://www.bfr.bund.de/cm/343/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln.pdf"
+        },
+        {
+          "title": "EFSA Overview on Tolerable Upper Intake Levels (2024)",
+          "url": "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+        },
+        {
+          "title": "BfR FAQ: biotin supplements can falsify laboratory tests",
+          "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/biotin-supplemente-koennen-laboruntersuchungen-verfaelschen/"
+        }
+      ],
+      "nervaralab_tool": "https://nervaralab.com/pages/nrv-rechner-naehrstoffe",
+      "nervaralab_reference_page": "https://nervaralab.com/pages/dosierung-tagesbedarf"
+    },
+    {
+      "nutrient_de": "Pantothensäure",
+      "nutrient_en": "Pantothenic acid",
+      "unit": "mg",
+      "dge_reference_women": 5,
+      "dge_reference_men": 5,
+      "dge_note": null,
+      "nrv_eu": 6,
+      "bfr_max_per_daily_portion_supplement": null,
+      "bfr_note": "no maximum level needed",
+      "efsa_tolerable_upper_intake_level": null,
+      "efsa_note": "not established",
+      "sources": [
+        {
+          "title": "DGE/ÖGE reference values (2024), vitamins – via gesundheit.gv.at",
+          "url": "https://www.gesundheit.gv.at/leben/ernaehrung/info/tagesbedarf-vitamine.html"
+        },
+        {
+          "title": "Regulation (EU) No 1169/2011, Annex XIII (NRV)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/deu"
+        },
+        {
+          "title": "BfR opinion 009/2021, maximum levels for vitamins and minerals in food supplements",
+          "url": "https://www.bfr.bund.de/cm/343/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln.pdf"
+        },
+        {
+          "title": "EFSA Overview on Tolerable Upper Intake Levels (2024)",
+          "url": "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+        }
+      ],
+      "nervaralab_tool": "https://nervaralab.com/pages/nrv-rechner-naehrstoffe",
+      "nervaralab_reference_page": "https://nervaralab.com/pages/dosierung-tagesbedarf"
+    },
+    {
+      "nutrient_de": "Jod",
+      "nutrient_en": "Iodine",
+      "unit": "µg",
+      "dge_reference_women": 200,
+      "dge_reference_men": 200,
+      "dge_note": null,
+      "nrv_eu": 150,
+      "bfr_max_per_daily_portion_supplement": 100,
+      "bfr_note": null,
+      "efsa_tolerable_upper_intake_level": 600,
+      "efsa_note": null,
+      "sources": [
+        {
+          "title": "DGE/ÖGE reference values (2024), minerals – via gesundheit.gv.at",
+          "url": "https://www.gesundheit.gv.at/leben/ernaehrung/info/mineralstoffe-tagesbedarf.html"
+        },
+        {
+          "title": "Regulation (EU) No 1169/2011, Annex XIII (NRV)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/deu"
+        },
+        {
+          "title": "BfR opinion 009/2021, maximum levels for vitamins and minerals in food supplements",
+          "url": "https://www.bfr.bund.de/cm/343/aktualisierte-hoechstmengenvorschlaege-fuer-vitamine-und-mineralstoffe-in-nahrungsergaenzungsmitteln-und-angereicherten-lebensmitteln.pdf"
+        },
+        {
+          "title": "EFSA Overview on Tolerable Upper Intake Levels (2024)",
+          "url": "https://www.efsa.europa.eu/sites/default/files/2024-05/ul-summary-report.pdf"
+        }
+      ],
+      "nervaralab_tool": "https://nervaralab.com/pages/nrv-rechner-naehrstoffe",
+      "nervaralab_reference_page": "https://nervaralab.com/pages/dosierung-tagesbedarf"
+    },
+    {
+      "nutrient_de": "EPA + DHA (Omega-3)",
+      "nutrient_en": "EPA + DHA (omega-3)",
+      "unit": "mg",
+      "dge_reference_women": null,
+      "dge_reference_men": null,
+      "dge_note": "no DGE value; EFSA adequate intake 250 mg/day",
+      "nrv_eu": null,
+      "bfr_max_per_daily_portion_supplement": null,
+      "bfr_note": null,
+      "efsa_tolerable_upper_intake_level": 5000,
+      "efsa_note": "supplemental intake up to 5 g/day raises no safety concerns",
+      "sources": [
+        {
+          "title": "EFSA Dietary Reference Values for fats (2010)",
+          "url": "https://www.efsa.europa.eu/en/efsajournal/pub/1461"
+        },
+        {
+          "title": "EFSA Upper Intake Level of EPA, DHA and DPA (2012)",
+          "url": "https://www.efsa.europa.eu/en/efsajournal/pub/2815"
+        }
+      ],
+      "nervaralab_tool": "https://nervaralab.com/pages/nrv-rechner-naehrstoffe",
+      "nervaralab_reference_page": "https://nervaralab.com/pages/dosierung-tagesbedarf"
+    },
+    {
+      "nutrient_de": "Koffein",
+      "nutrient_en": "Caffeine",
+      "unit": "mg",
+      "dge_reference_women": null,
+      "dge_reference_men": null,
+      "dge_note": "not a nutrient",
+      "nrv_eu": null,
+      "bfr_max_per_daily_portion_supplement": null,
+      "bfr_note": null,
+      "efsa_tolerable_upper_intake_level": 400,
+      "efsa_note": "per day for healthy adults; single dose up to 200 mg",
+      "sources": [
+        {
+          "title": "EFSA Scientific Opinion on the safety of caffeine (2015)",
+          "url": "https://www.efsa.europa.eu/en/efsajournal/pub/4102"
+        }
+      ],
+      "nervaralab_tool": "https://nervaralab.com/pages/koffein-rechner",
+      "nervaralab_reference_page": "https://nervaralab.com/pages/dosierung-tagesbedarf"
+    }
+  ]
+}
