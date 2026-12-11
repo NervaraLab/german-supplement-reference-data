@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "German Supplement Reference Data"
+abstract: "Source-linked reference data for food supplements in Germany: DGE reference intakes, EU NRV, BfR maximum levels, EFSA upper limits, nutrient combinations and timing with medications."
+type: dataset
+authors:
+  - name: "NervaraLab"
+    website: "https://nervaralab.com"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: CC-BY-4.0
+url: "https://github.com/NervaraLab/german-supplement-reference-data"
+keywords:
+  - nutrition
+  - food supplements
+  - Nahrungsergänzungsmittel
+  - DGE
+  - BfR
+  - EFSA
+  - NRV
+  - drug-nutrient interactions
