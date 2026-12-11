@@ -1,0 +1,72 @@
+{
+  "$comment": "Example of a transparent supplement label record. Every number is copied from the printed label and the published lab report. Product: NervaraLab Magnesium 5-fach Komplex Kapseln mit Vitamin B6.",
+  "schema_version": "1.0.0",
+  "product": {
+    "brand": "NervaraLab",
+    "name": "Magnesium 5-fach Komplex Kapseln mit Vitamin B6",
+    "legal_name_de": "Nahrungsergänzungsmittel mit Magnesium",
+    "gtin13": "4262487490972",
+    "url": "https://nervaralab.com/products/magnesium-komplex-kapseln",
+    "market": "DE",
+    "form": "capsule",
+    "capsule_shell": "Hydroxypropylmethylcellulose",
+    "units_per_package": 120,
+    "net_weight_g": 109.0,
+    "serving": { "size": 2, "unit": "capsules", "label_text_de": "Täglich 2 Kapseln mit 250 ml Wasser einnehmen." },
+    "servings_per_package": 60
+  },
+  "composition_per_serving": [
+    { "compound_de": "Magnesiumbisglycinat", "compound_en": "magnesium bisglycinate", "amount": 400, "unit": "mg", "type": "compound (raw material amount)" },
+    { "compound_de": "Magnesiumgluconat", "compound_en": "magnesium gluconate", "amount": 370.70, "unit": "mg", "type": "compound (raw material amount)" },
+    { "compound_de": "Magnesium-DL-Malat", "compound_en": "magnesium DL-malate", "amount": 333.32, "unit": "mg", "type": "compound (raw material amount)" },
+    { "compound_de": "Magnesiumtaurat", "compound_en": "magnesium taurate", "amount": 200, "unit": "mg", "type": "compound (raw material amount)" },
+    { "compound_de": "Magnesiumcitrat", "compound_en": "magnesium citrate", "amount": 200, "unit": "mg", "type": "compound (raw material amount)" }
+  ],
+  "nutrients_per_serving": [
+    { "nutrient": "Magnesium (elemental)", "amount": 250, "unit": "mg", "nrv_percent": 66.7, "per_unit": { "amount": 125, "unit": "mg", "per": "capsule" },
+      "elemental_split_by_compound": null, "elemental_split_note": "Not stated on the label; requested from the manufacturer." },
+    { "nutrient": "Vitamin B6", "form_de": "Pyridoxinhydrochlorid", "amount": 1.4, "unit": "mg", "nrv_percent": 100 }
+  ],
+  "ingredients_de": "Magnesiumbisglycinat, Magnesiumgluconat, Magnesium-DL-Malat, Überzugsmittel: Hydroxypropylmethylcellulose, Magnesiumsalze der Zitronensäure, Magnesiumtaurat, Sonnenblumensamenöl, Pyridoxinhydrochlorid (Vitamin B6).",
+  "free_from_per_label": ["magnesium oxide", "magnesium stearate", "talc", "sweeteners"],
+  "allergens_declared": [],
+  "authorised_claims_eu_432_2012": [
+    "Magnesium trägt zu einer normalen Muskelfunktion bei.",
+    "Vitamin B6 trägt zu einer normalen psychischen Funktion bei."
+  ],
+  "warnings_de": [
+    "Die angegebene empfohlene tägliche Verzehrmenge darf nicht überschritten werden.",
+    "Außerhalb der Reichweite von Kindern aufbewahren.",
+    "Nahrungsergänzungsmittel sind kein Ersatz für eine ausgewogene und abwechslungsreiche Ernährung sowie eine gesunde Lebensweise."
+  ],
+  "storage_de": "Geschlossen, trocken, kühl und lichtgeschützt lagern.",
+  "lab_report": {
+    "laboratory": "PLENUM Analytik (Dr. Born & Partner), Ennepetal, Germany – external food laboratory",
+    "batch_tested": "A0101BODMA6",
+    "best_before_tested_batch": "2029-01-31",
+    "test_date": "2026-03-06",
+    "sample": "sealed original package, 120 capsules",
+    "scope": ["heavy metals", "microbiology"],
+    "not_tested": ["declared content of magnesium and vitamin B6 (based on recipe and label)"],
+    "results": [
+      { "parameter": "Lead (Pb)", "result": "< 3.0", "unit": "mg/kg" },
+      { "parameter": "Arsenic (As)", "result": "< 1.0", "unit": "mg/kg" },
+      { "parameter": "Cadmium (Cd)", "result": "< 0.5", "unit": "mg/kg" },
+      { "parameter": "Mercury (Hg)", "result": "< 0.1", "unit": "mg/kg" },
+      { "parameter": "Aerobic mesophilic count", "result": "< 1000", "unit": "CFU/g" },
+      { "parameter": "Yeasts and moulds", "result": "< 100", "unit": "CFU/g" },
+      { "parameter": "Enterobacteriaceae", "result": "< 100", "unit": "CFU/g" },
+      { "parameter": "Salmonella", "result": "negative", "unit": null },
+      { "parameter": "E. coli", "result": "negative", "unit": null }
+    ],
+    "verdict_de": "nicht zu beanstanden",
+    "current_batch_note": "Batch currently shipped: A0105BODM5K (best before 2029-05-31), released by the manufacturer; no separate lab report for this batch yet – the report above refers to the previous batch.",
+    "report_pdf_index": "https://nervaralab.com/pages/laboranalysen#berichte"
+  },
+  "references": {
+    "nrv_basis": "Regulation (EU) No 1169/2011, Annex XIII",
+    "claims_basis": "Regulation (EU) No 432/2012",
+    "thresholds_dataset": "../data/dge-bfr-efsa-thresholds.json"
+  },
+  "record_date": "2026-12-11"
+}
