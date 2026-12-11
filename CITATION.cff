@@ -7,6 +7,14 @@ authors:
   - name: "NervaraLab"
     website: "https://nervaralab.com"
 version: "1.0.0"
+doi: "10.5281/zenodo.25107838"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25107838"
+    description: "Concept DOI (all versions)"
+  - type: url
+    value: "https://nervaralab.com"
+    description: "Publisher website with live tables and calculators"
 date-released: "2026-12-11"
 license: CC-BY-4.0
 url: "https://github.com/NervaraLab/german-supplement-reference-data"
